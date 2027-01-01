@@ -13,9 +13,9 @@ Devices are tiered FOR ZOMD Ceramic:
 
 Planned **Native** devices:
 
-- **Samsung Galaxy Fold (aka Z Fold 1)**
-- **OnePlus 6 & 6T**
-- **Samsung Galaxy S6, S6 Edge, S6 Edge+**
+- **Samsung Galaxy Fold (aka Z Fold 1)** – Codename: **FLEX**
+- **OnePlus 6 & 6T** – Codename: **Bufé**
+- **Samsung Galaxy S6, S6 Edge, S6 Edge+** – Codename: **TRIPLETROUBLE**
 
 ### Trivia about low-end devices
 ZOMD Ceramic will have something similar to Android Go for devices with:
